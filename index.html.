@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neski Clips AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b14;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:28px 15px;background:#11182b}
+h1{color:#00e5ff;margin:0;font-size:32px}
+header p{color:#aaa}
+main{max-width:650px;margin:25px auto;padding:15px}
+.card{background:#151d30;padding:22px;border-radius:16px;margin-bottom:20px}
+h2{color:#00e5ff}
+input,select,button{width:100%;padding:14px;margin:9px 0;border:0;border-radius:9px;font-size:15px}
+input,select{background:#273149;color:white}
+button{background:#00d9f5;color:#061018;font-weight:bold}
+button:active{opacity:.7}
+#status{color:#00e5ff;line-height:1.6}
+footer{text-align:center;color:#777;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>NESKI CLIPS AI</h1>
+<p>Transforme vídeos em cortes para viralizar</p>
+</header>
+<main>
+<div class="card">
+<h2>🎬 Criar cortes</h2>
+<p>Envie um vídeo para começar.</p>
+<input type="file" id="video" accept="video/*">
+<label>Plataforma</label>
+<select id="platform">
+<option>TikTok</option>
+<option>YouTube Shorts</option>
+<option>Instagram Reels</option>
+<option>Todas</option>
+</select>
+<label>Quantidade de cortes</label>
+<select id="quantity">
+<option>3</option>
+<option>5</option>
+<option>10</option>
+</select>
+<button onclick="start()">ANALISAR VÍDEO</button>
+<p id="status">Aguardando vídeo...</p>
+</div>
+<div class="card">
+<h2>⚡ Recursos</h2>
+<p>• Preparação para cortes automáticos</p>
+<p>• Conteúdo vertical 9:16</p>
+<p>• Foco em TikTok, Reels e Shorts</p>
+<p>• Interface em português</p>
+</div>
+</main>
+<footer>NESKI CLIPS AI © 2026</footer>
+<script>
+function start(){
+const file=document.getElementById('video').files[0];
+const status=document.getElementById('status');
+if(!file){
+status.textContent='Escolha um vídeo primeiro.';
+return;
+}
+status.textContent='Vídeo selecionado: '+file.name+
+'. Interface pronta. A análise automática por IA ainda precisa ser conectada.';
+}
+</script>
+</body>
+</html>
